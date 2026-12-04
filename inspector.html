@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Дизайн кнопки</title>
+<style>
+:root { color-scheme: dark; font: 13px "Segoe UI", sans-serif; color: #eee; }
+body { margin: 12px 14px; }
+.setting { display: flex; align-items: center; gap: 12px; }
+label { white-space: nowrap; }
+select { flex: 1; min-width: 90px; padding: 5px 8px; color: inherit; background: #33363f; border: 1px solid #515667; border-radius: 6px; font: inherit; }
+select:focus { outline: 2px solid #aebeff; outline-offset: 2px; }
+</style>
+</head>
+<body>
+<div class="setting">
+<label for="design">Дизайн кнопки</label>
+<select id="design" disabled>
+<option value="classic">Классический</option>
+<option value="glass">Стекло</option>
+</select>
+</div>
+<script src="inspector.js"></script>
+</body>
+</html>
